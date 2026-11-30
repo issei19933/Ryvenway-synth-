@@ -103,6 +103,7 @@ void RyvenwaySynthProcessor::applyStateXml (const juce::XmlElement& xml)
 {
     if (! xml.hasTagName (apvts.state.getType())) return;
     apvts.replaceState (juce::ValueTree::fromXml (xml));
+    if (xml.hasAttribute ("presetName")) presets.setCurrentName (xml.getStringAttribute ("presetName"));
     for (int i = 0; i < rsynth::kNumOscs; ++i)
     {
         const juce::String path = xml.getStringAttribute ("sample" + juce::String (i + 1));

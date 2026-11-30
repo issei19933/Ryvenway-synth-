@@ -1,7 +1,7 @@
 // Ryvenway Synth — déclaration des paramètres (APVTS) et lien avec le moteur
 #pragma once
 #include <juce_audio_processors/juce_audio_processors.h>
-#include "dsp/SynthParams.h"
+#include "SynthParams.h"
 
 namespace pid
 {

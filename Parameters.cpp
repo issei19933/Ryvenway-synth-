@@ -1,5 +1,5 @@
 #include "Parameters.h"
-#include "dsp/Wavetables.h"
+#include "Wavetables.h"
 
 using namespace rsynth;
 using APF = juce::AudioParameterFloat;

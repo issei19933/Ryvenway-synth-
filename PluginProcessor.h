@@ -5,7 +5,7 @@
 #include <juce_audio_utils/juce_audio_utils.h>
 #include "Parameters.h"
 #include "Presets.h"
-#include "dsp/SynthEngine.h"
+#include "SynthEngine.h"
 
 class RyvenwaySynthProcessor : public juce::AudioProcessor
 {

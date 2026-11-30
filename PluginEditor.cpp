@@ -743,6 +743,7 @@ void RyvenwaySynthEditor::resized()
 void RyvenwaySynthEditor::timerCallback()
 {
     const auto sp = proc.snapshotParams();
+    if (presetBox.getText() != proc.presets.getCurrentName()) refreshPresetList();
     if (pages[currentTab]) pages[currentTab]->refresh (sp);
     proc.engine.copyScope (scope.data.data(), (int) scope.data.size());
     scope.repaint();

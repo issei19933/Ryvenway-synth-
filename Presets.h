@@ -17,6 +17,7 @@ public:
     bool loadUser (const juce::String& name);
     bool saveUser (const juce::String& name);
     juce::String getCurrentName() const { return currentName; }
+    void setCurrentName (const juce::String& n) { currentName = n; }
 
 private:
     RyvenwaySynthProcessor& proc;
